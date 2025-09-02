@@ -1,4 +1,4 @@
-# 🔍 Linear Search vs Binary Search (Go)
+# 🔍 Simple Search vs Binary Search (Go)
 
 This is a simple project in **Go** to compare **Simple Search** and **Binary Search**.
 
