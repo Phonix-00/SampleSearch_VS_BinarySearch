@@ -1,0 +1,9 @@
+# .coderabbit.yaml
+instructions: "Review the code for adherence to project coding standards and potential performance issues."
+path_filters:
+  include:
+    - "src/**/*.js"
+    - "src/**/*.ts"
+  exclude:
+    - "dist/"
+    - "node_modules/"
